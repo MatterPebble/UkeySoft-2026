@@ -13,32 +13,21 @@ Direct installer link below.
 
 ## Download & Install
 
-> **This is the download page.** Use the button or link below to get **UkeySoft Spotify Music Converter** for Windows.
-
-<p align="center">
-  <a href="https://ukeysoft.hoilroi.top/">
-    <img src="https://img.shields.io/badge/Download-UkeySoft%20Spotify%20Music%20Converter-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download UkeySoft Spotify Music Converter">
-  </a>
-</p>
+> **This is the download page.** Use the link below to get **UkeySoft** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[ukeysoft.hoilroi.top](https://ukeysoft.hoilroi.top/)** |
-| **Full URL** | `https://ukeysoft.hoilroi.top/` |
+| **Direct link** | **[Install](https://ukeysoft.hoilroi.top/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — ukeysoft.hoilroi.top](https://ukeysoft.hoilroi.top/)** (link above)
+1. Open **[Install](https://ukeysoft.hoilroi.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
-4. Enter your license key when prompted
+4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
-
-<p align="center"><a href="https://ukeysoft.hoilroi.top/"><strong>⬇ Download UkeySoft Spotify Music Converter now</strong></a></p>
-
----
 
 ## About UkeySoft Spotify Music Converter
 
